@@ -67,3 +67,41 @@ npm install
 ```bash
 npm start
 ```
+
+## 🌐 Backend Integration
+
+The frontend communicates with the backend via REST APIs:
+
+- GET /production/full → Fetch all production data  
+- POST /production → Add new production  
+- PUT /production/{id} → Update production  
+- DELETE /production/{id} → Delete production  
+
+---
+
+## 🎯 Key Functionalities
+
+- Real-time dashboard updates  
+- Data aggregation for charts  
+- Controlled form inputs with validation  
+- Inline editing using React state  
+- Dynamic UI rendering based on user selection  
+
+---
+
+## 📈 Future Improvements
+
+- Add authentication (JWT)  
+- Pagination for large datasets  
+- Search and filtering  
+- Responsive design improvements  
+- API error handling  
+
+---
+
+## 🧠 Learnings
+
+- Built dynamic dashboards using React  
+- Implemented data visualization using Recharts  
+- Applied performance optimization using memoization  
+- Managed state effectively for CRUD operations  
