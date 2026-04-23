@@ -55,3 +55,15 @@ src/
 ├── index.js
 ├── styles/
 └── components/
+```
+## ▶️ Getting Started
+
+### 1. Install dependencies
+
+```bash
+npm install
+```
+
+```bash
+npm start
+```
