@@ -24,10 +24,11 @@ function App() {
     shift: "",
   });
   useEffect(() => {
-    fetch("http://localhost:8081/production/full")
+    fetch("http://localhost:8080/production/full")
       .then((res) => res.json())
       .then((data) => setData(data));
   }, []);
+  // console.log(data);
   const totalProduction = data.reduce(
     (sum, item) => sum + item.unitsProduced,
     0
@@ -111,7 +112,7 @@ const shiftData = useMemo(() => {
       return;
     }
 
-    fetch("http://localhost:8081/production", {
+    fetch("http://localhost:8080/production", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
@@ -122,13 +123,13 @@ const shiftData = useMemo(() => {
   };
 
   const deleteProduction = (id) => {
-    fetch(`http://localhost:8081/production/${id}`, {
+    fetch(`http://localhost:8080/production/${id}`, {
       method: "DELETE",
     }).then(() => window.location.reload());
   };
 
   const updateProduction = () => {
-    fetch(`http://localhost:8081/production/${editingId}`, {
+    fetch(`http://localhost:8080/production/${editingId}`, {
       method: "PUT",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(editForm),
